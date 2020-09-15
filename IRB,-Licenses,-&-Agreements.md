@@ -1,0 +1,1 @@
+`TOOLTIP: Use this page to record any publicly-shareable agreements connected to research and development, including IRB documentary requirements, sharing agreements, and software licenses for related products, software, tools, libraries. If there are no document templates in the directory, please note so here and do not delete this page.`  

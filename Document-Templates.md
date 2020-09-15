@@ -1,0 +1,1 @@
+`TOOLTIP: include here a link to and description of any document template structures and usage, including for development reports, meeting notes, issue reports, user research profiles, legal documents (e.g. NDAs & contributor agreements), specification documents, etc. here. If there are no document templates in the directory, please note so here and do not delete this page.`
